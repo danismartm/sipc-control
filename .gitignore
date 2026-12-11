@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+
+# Entornos virtuales
+.venv/
+venv/
+ENV/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Cachés de herramientas y tests
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Editores y entorno
+.vscode/
+.idea/
+*.swp
+.env

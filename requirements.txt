@@ -1,0 +1,5 @@
+mediapipe==0.10.21
+pymunk>=6.8.0,<8.0.0
+pygame>=2.6.0
+opencv-python>=4.9.0
+numpy>=1.26.0,<2.0.0
